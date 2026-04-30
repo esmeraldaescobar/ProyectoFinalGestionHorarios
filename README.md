@@ -34,7 +34,9 @@ La base de datos del proyecto se incluye como respaldo en el archivo:
 ## Autores
 
 * Esmeralda Escobar
-* Equipo de proyecto académico
+* Rodrigo Avelar
+* Alexander Garcia
+* Omar Zuniga
 
 ## Proyecto académico
 
